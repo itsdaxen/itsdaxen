@@ -7,6 +7,8 @@ Student at the University of Oulu, specializing in Computer Engineering. Focused
 
 ## Projects
 
+- **[RE:HOME](https://github.com/itsdaxen/RE-HOME)**: Built a room hub that reuses an old Android phone for heating, lighting and electricity-price awareness. Integrated an nRF52840 running Zephyr, a BME280 sensor, a Zigbee light and a Bluetooth smart plug, with a custom 3D-printed enclosure. Thermal learning and eight-hour heating planning run locally on the phone in Java, with no cloud AI fees. In a 36-hour simulation, Smart Heating reduced spot-energy cost by 9.87% versus a fixed 21°C target.
+
 - **[PicoRTOS Gesture-based Morse Device](https://github.com/itsdaxen/JTKJ-PicoRTOS-Project):** Ongoing co-developed project. So far, IMU readings have been successfully processed which resulted in creating a position-dependent Morse code input device. The device also will be gesture-based, with  tapping count as input to trigger Morse code accordingly. Sending data over serial and displaying on OLED will be implemented.
 
 - **[WardView](https://github.com/itsdaxen/WardView)**: Bedside patient-monitor UI prototype built with Qt Quick, QML, C++17, and CMake. Includes C++ alarm and trend models, editable alarm acknowledgement, and responsive navigation. Uses demo data.
