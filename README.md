@@ -26,3 +26,5 @@ Student at the University of Oulu, specializing in Computer Engineering. Focused
 - **[iMeal](https://github.com/itsdaxen/imeal)**: A useful AI meal planning and groceries with Next.js, TypeScript, and Supabase. [Demo](https://imealv2.vercel.app)
 
 - **[RoomOS](https://github.com/itsdaxen/RoomOS)**: The project is under active development. It will be an OS made for baremetal ARM64, forcing me to learn more and use **machine code**, **assembly**, and eventually C. The project will start with a simpler start and features are meant to be added over a long span of time. For writing code, **Vim** will be used.
+
+- Feel free to check out my **[assembly experiments repo](https://github.com/itsdaxen/assembly-projects)**. It includes Y86-64 exercises on bitwise multiplication, modular exponentiation, stack-based averages, and decoding an ambient-light sensor reading.
